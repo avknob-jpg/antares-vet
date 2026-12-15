@@ -1,0 +1,133 @@
+/* Страницы юридических документов демо-сайта. */
+
+.legal-header .header__inner {
+  justify-content: space-between;
+}
+
+.legal-back {
+  color: var(--on-dark);
+  font-size: 16px;
+  line-height: 1.3;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  white-space: nowrap;
+}
+
+.legal {
+  padding-block: clamp(48px, 7vw, 104px) clamp(64px, 8vw, 120px);
+  background: var(--paper);
+}
+
+.legal__inner {
+  max-width: 760px;
+}
+
+.legal h1 {
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: clamp(2.4rem, 5vw, 4.6rem);
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.legal__meta {
+  margin-top: 26px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.legal__note {
+  margin-top: 28px;
+  padding: clamp(18px, 2.4vw, 28px);
+  background: var(--paper-2);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.legal section {
+  margin-top: clamp(36px, 4vw, 52px);
+}
+
+.legal h2 {
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: clamp(1.5rem, 2.1vw, 2rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.legal p,
+.legal li {
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.legal p {
+  margin-top: 14px;
+}
+
+.legal ul,
+.legal ol {
+  margin-top: 14px;
+  padding-left: 1.15em;
+}
+
+.legal li + li {
+  margin-top: 6px;
+}
+
+.legal a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.legal__back {
+  display: inline-flex;
+  align-items: center;
+  margin-top: clamp(40px, 5vw, 64px);
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.legal-footer {
+  padding-block: 28px;
+  background: var(--night);
+  color: var(--on-dark-muted);
+}
+
+.legal-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 28px;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.legal-footer a {
+  color: var(--on-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+@media (max-width: 600px) {
+  .legal p,
+  .legal li {
+    font-size: 17px;
+  }
+
+  .legal__meta {
+    font-size: 14px;
+  }
+}
